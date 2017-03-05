@@ -4,8 +4,8 @@ There are lots of ways to contribute to MyFavoriteMeetingPlace.com. You certainl
 
 IMPORTANT RULES:
 1. We want people to help contribute. Feel free to make mistakes. Pretty much anything you can do can be fixed if you make a mistake. 
-2. If you are nervous about what you are doing/contributing, just make sure to document what you have done in the [issue tracker](https://github.com/stpaultim/twin-cities-meeting-space/issues) and we will provide feedback. 
-3. Ask questions (use our [issue tracker](https://github.com/stpaultim/twin-cities-meeting-space/issues) to ask questions). Start a new issue or comment on an existing issue. 
+1. If you are nervous about what you are doing/contributing, just make sure to document what you have done in the [issue tracker](https://github.com/stpaultim/twin-cities-meeting-space/issues) and we will provide feedback. 
+1. Ask questions (use our [issue tracker](https://github.com/stpaultim/twin-cities-meeting-space/issues) to ask questions). Start a new issue or comment on an existing issue. 
 
 We need help with the following tasks:
 
