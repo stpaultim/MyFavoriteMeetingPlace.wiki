@@ -1,5 +1,7 @@
 Welcome to the My Favorite Meeting Place wiki!
 
+We are using this Github project to manage contributions to the My Favorite Meeting Place project. If you would like to help contribute to this project, [check out this page](How-to-help). 
+
 Some important links
 * [How to help](https://github.com/stpaultim/twin-cities-meeting-space/wiki/How-to-help)
 * [Social Media](Social-Media)
