@@ -1,3 +1,5 @@
+# How to contribute to MyFavoriteMeetingPlace.com project?
+
 There are lots of ways to contribute to MyFavoriteMeetingPlace.com. You certainly don't need to be a web developer or coder. We need help with the following tasks:
 
 1. Testing the user interface and offering feedback.
