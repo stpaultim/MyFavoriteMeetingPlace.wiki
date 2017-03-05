@@ -14,3 +14,4 @@ There are lots of ways to contribute to MyFavoriteMeetingPlace.com. You certainl
 2. Reviewing the content/data and making sure it is fresh and accurate. 
 3. Helping promote the site via social media.
 4. Adding new content to the site. 
+5. Look for an [issue that needs work](https://github.com/stpaultim/twin-cities-meeting-space/issues?q=is%3Aissue+is%3Aopen+label%3A%22Action+Item%22). 
