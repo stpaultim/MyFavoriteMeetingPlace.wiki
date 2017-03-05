@@ -13,10 +13,12 @@ There are lots of ways to contribute to MyFavoriteMeetingPlace.com. You certainl
 1. Testing the user interface and offering feedback.
     1. [Test registration process](https://github.com/stpaultim/twin-cities-meeting-space/issues/23)
 2. Reviewing the content/data and making sure it is fresh and accurate. 
+    1. [Review content](https://github.com/stpaultim/twin-cities-meeting-space/issues/30)
 3. Helping promote the site via social media.
     1. [Post something in your own social media feeds](https://github.com/stpaultim/twin-cities-meeting-space/issues/29)
     2. [Follow us on Facebook or Twitter](https://github.com/stpaultim/twin-cities-meeting-space/wiki/Social-Media)
 4. Adding new content to the site. 
     1. [Add content](https://github.com/stpaultim/twin-cities-meeting-space/issues/15)
 5. Look for an [issue that needs work](https://github.com/stpaultim/twin-cities-meeting-space/issues?q=is%3Aissue+is%3Aopen+label%3A%22Action+Item%22). 
-6. Tell us how you would like to help. [Open a new issue](https://github.com/stpaultim/twin-cities-meeting-space/issues/new)
+6. Tell us how you would like to help. 
+    1. [Open a new issue](https://github.com/stpaultim/twin-cities-meeting-space/issues/new)
